@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
+  <identifier>IN-DEMO-BIDAR-FLOOD-001</identifier>
+  <sender>DEMO-NDMA-SACHET</sender>
+  <sent>2026-08-22T12:00:00+05:30</sent>
+  <status>Actual</status>
+  <msgType>Alert</msgType>
+  <scope>Public</scope>
+  <info>
+    <language>en-IN</language>
+    <category>Met</category>
+    <event>Flash Flood</event>
+    <urgency>Immediate</urgency>
+    <severity>Severe</severity>
+    <certainty>Observed</certainty>
+    <effective>2026-08-22T12:00:00+05:30</effective>
+    <onset>2026-08-22T12:00:00+05:30</onset>
+    <expires>2027-08-22T12:00:00+05:30</expires>
+    <headline>Severe flash flood warning for Bidar district. Move to higher ground.</headline>
+    <description>Sample CAP alert for local SOS testing. Replace with live Sachet feed in production.</description>
+    <instruction>Confirm you are safe in the app. If you do not respond, your location will be shared with rescuers and NGOs.</instruction>
+    <area>
+      <areaDesc>Bidar district of Karnataka</areaDesc>
+      <polygon>17.5,77.0 18.4,77.0 18.4,77.9 17.5,77.9 17.5,77.0</polygon>
+    </area>
+  </info>
+</alert>

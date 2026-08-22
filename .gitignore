@@ -1,0 +1,7 @@
+node_modules/
+data/*.db
+data/*.db-*
+.env
+.DS_Store
+src/.git
+.nested-src-git/
